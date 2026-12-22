@@ -92,3 +92,13 @@ These figures count connections opened, not data volumes.
   restart VS Code Server.
 - Then check in the data that connections to
   mobile.events.data.microsoft.com disappear.
+
+  ### Late morning: VS Code telemetry turned off
+
+- Around 10:50 Brussels time (09:50 UTC): VS Code telemetry level set
+  to off, feedback and edit stats unchecked, experiments disabled,
+  Copilot extensions disabled, VS Code Server restarted on the host.
+- To check tomorrow: no more connections to
+  mobile.events.data.microsoft.com, default.exp-tas.com or
+  githubcopilot.com after this time.
+
