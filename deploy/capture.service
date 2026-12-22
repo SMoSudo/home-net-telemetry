@@ -1,0 +1,12 @@
+[Unit]
+Description=Capture reseau
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+ExecStart=/usr/bin/tcpdump -i enx00e04c6800a3 -nn -U -Z drarom -G 3600 -w /home/drarom/home-net-telemetry/data/raw/capture_%%Y%%m%%d_%%H%%M%%S.pcap host 192.168.0.138 and not port 22
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
