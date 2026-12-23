@@ -5,6 +5,8 @@ from pathlib import Path
 
 import duckdb
 
+log = logging.getLogger(__name__)
+
 ROOT = Path(__file__).resolve().parents[2]
 RAW = ROOT / 'data' / 'raw'
 BRONZE = ROOT / 'data' / 'bronze'
