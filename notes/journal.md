@@ -102,3 +102,14 @@ These figures count connections opened, not data volumes.
   mobile.events.data.microsoft.com, default.exp-tas.com or
   githubcopilot.com after this time.
 
+## 2026-12-23
+
+- Morning: final ingestion, then capture service stopped and disabled.
+  Ingested pcap files deleted; bronze Parquet files kept for the
+  silver and gold layers.
+- Telemetry check: - Direct check on the last capture file (not ingested), which covers a
+  short VS Code session after the change: 2 connections to
+  mobile.events.data.microsoft.com (versus 200 to 580 per hour during
+  active sessions before), none to default.exp-tas.com or
+  githubcopilot.com. Telemetry strongly reduced, not eliminated.
+  Remaining source to identify (possibly an extension).
