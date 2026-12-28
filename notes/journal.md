@@ -113,3 +113,14 @@ These figures count connections opened, not data volumes.
   active sessions before), none to default.exp-tas.com or
   githubcopilot.com. Telemetry strongly reduced, not eliminated.
   Remaining source to identify (possibly an extension).
+
+## 2026-12-28
+
+### Afternoon: ingestion script refactored (away from the server)
+
+- `src/hnt/ingest.py` rewritten into small named functions, edited
+  directly on GitHub (no access to the server).
+- Checked with py_compile and Ruff only. Not yet run against real
+  captures: the capture service is stopped and data/raw is empty.
+- Next time on the server: `git pull` first, then test the new script
+  on two short captures before considering it validated.
